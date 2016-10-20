@@ -7,6 +7,8 @@
 4. Android 手机一部（自己去某宝花200大洋买一个）
 5. vysor 1.5.6（共享Android 手机屏幕）[下载](http://www.vysor.io/)
 
+--------------------------------------------------------------------------------------------------------
+
 ### 编码实现步骤
 1. [底部菜单导航实现](https://github.com/BruceAnda/SVMPro_V2/wiki/Chapter1)
 2. [实现采样功能](https://github.com/BruceAnda/SVMPro_V2/wiki/Chapter2)
