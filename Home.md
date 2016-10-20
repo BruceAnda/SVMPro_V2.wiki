@@ -1,0 +1,15 @@
+# 软件实现
+
+### 需要的环境
+1. JDK1.8版本 [下载](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
+2. Android Studio 2.2 [下载](http://www.android-studio.org/)
+3. Android SDK 24（安装好Android Studio后使用Android Studio下载）
+4. Android 手机一部（自己去某宝花200大洋买一个）
+5. vysor 1.5.6（共享Android 手机屏幕）[下载](http://www.vysor.io/)
+
+### 编码实现步骤
+1. 底部菜单导航实现
+2. 实现采样功能
+3. 实现训练功能
+4. 实现预测功能
+5. 实现设置功能
