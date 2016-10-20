@@ -97,7 +97,11 @@
         <item name="android:paddingRight">10dp</item>
     </style>
 ```
-选择器（src-->main-->res-->drawable-->string.xml）
+选择器（{src-->main-->res-->drawable-->tab_samping_selector.xml,
+src-->main-->res-->drawable-->tab_samping_selector.xml,
+src-->main-->res-->drawable-->tab_samping_selector.xml,
+src-->main-->res-->drawable-->tab_samping_selector.xml,}）
 ```xml
+
 ```
 ###### Java代码编写
