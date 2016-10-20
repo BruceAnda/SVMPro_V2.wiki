@@ -8,8 +8,8 @@
 5. vysor 1.5.6（共享Android 手机屏幕）[下载](http://www.vysor.io/)
 
 ### 编码实现步骤
-1. 底部菜单导航实现
-2. 实现采样功能
-3. 实现训练功能
-4. 实现预测功能
-5. 实现设置功能
+1. [底部菜单导航实现](https://github.com/BruceAnda/SVMPro_V2/wiki/Chapter1)
+2. [实现采样功能](https://github.com/BruceAnda/SVMPro_V2/wiki/Chapter1)
+3. [实现训练功能](https://github.com/BruceAnda/SVMPro_V2/wiki/Chapter1)
+4. [实现预测功能](https://github.com/BruceAnda/SVMPro_V2/wiki/Chapter1)
+5. [实现设置功能](https://github.com/BruceAnda/SVMPro_V2/wiki/Chapter1)
