@@ -16,3 +16,4 @@
 4. [实现训练功能](https://github.com/BruceAnda/SVMPro_V2/wiki/Chapter4)
 5. [实现预测功能](https://github.com/BruceAnda/SVMPro_V2/wiki/Chapter5)
 6. [实现设置功能](https://github.com/BruceAnda/SVMPro_V2/wiki/Chapter6)
+7. [给项目加上splash和登录注册（赠送内容）](https://github.com/BruceAnda/SVMPro_V2/wiki/Chapter7)
