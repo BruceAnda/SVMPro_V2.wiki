@@ -98,9 +98,10 @@
     </style>
 ```
 选择器（{src-->main-->res-->drawable-->tab_samping_selector.xml,
-src-->main-->res-->drawable-->tab_samping_selector.xml,
-src-->main-->res-->drawable-->tab_samping_selector.xml,
-src-->main-->res-->drawable-->tab_samping_selector.xml,}）
+src-->main-->res-->drawable-->tab_train_selector.xml,
+src-->main-->res-->drawable-->tab_predict_selector.xml,
+src-->main-->res-->drawable-->tab_setting_selector.xml,
+src-->main-->res-->drawable-->tab_text_selector.xml}）
 ```xml
 
 ```
