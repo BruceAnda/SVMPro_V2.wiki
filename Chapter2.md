@@ -12,7 +12,7 @@
 ![截图](https://github.com/BruceAnda/SVMPro_V2/blob/master/screenshot/chapter2/pic.png)
 
 ### 实现过程
-1. 主界面布局实现
+###### 主界面布局实现
 布局
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
@@ -100,4 +100,4 @@
 选择器（src-->main-->res-->drawable-->string.xml）
 ```xml
 ```
-2. Java代码编写
+###### Java代码编写
