@@ -5,5 +5,5 @@
 4. Android设备便宜
 
 ### 下面奉上两张图
-![](https://github.com/BruceAnda/SVMPro_V2/blob/master/screenshot/whyselectandroid/pic.png)
+![](https://github.com/BruceAnda/SVMPro_V2/blob/master/screenshot/whyselectandroid/pic3.png)
 ![](https://github.com/BruceAnda/SVMPro_V2/blob/master/screenshot/whyselectandroid/pic2.png)
